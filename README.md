@@ -1,4 +1,4 @@
-# CourseAI — Course Recommendation Website
+# SkillBridge — Course Recommendation Website
 
 A full-stack course recommendation platform built with **Spring Boot**, **Node.js**, **React**, and **MySQL**.
 
@@ -8,7 +8,7 @@ A full-stack course recommendation platform built with **Spring Boot**, **Node.j
 |------------|-----------------------------------------|
 | Frontend   | React 18, Vite, React Router, CSS Modules |
 | API Gateway| Node.js, Express, Axios, Rate Limiting  |
-| Backend    | Spring Boot 3, Spring Data JPA, Lombok  |
+| Backend    | Spring Boot 3, Spring Data JPA, Hibernate  |
 | Database   | MySQL 8                                 |
 
 ## Architecture
