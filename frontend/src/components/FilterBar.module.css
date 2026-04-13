@@ -1,0 +1,74 @@
+.filterBar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.section { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.label {
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+}
+
+.pill {
+  padding: 0.35rem 0.85rem;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.78rem;
+  transition: all var(--transition);
+}
+.pill:hover { border-color: var(--accent); color: var(--accent); }
+.pillActive {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+/* Difficulty pill active overrides */
+.diff_Beginner.pillActive    { background: var(--green); border-color: var(--green); }
+.diff_Intermediate.pillActive { background: var(--orange); border-color: var(--orange); }
+.diff_Advanced.pillActive    { background: var(--pink);  border-color: var(--pink); }
+
+.tag {
+  padding: 0.25rem 0.65rem;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.72rem;
+  transition: all var(--transition);
+}
+.tag:hover { border-color: var(--accent2); color: var(--accent2); }
+.tagActive {
+  background: rgba(167, 139, 250, 0.15);
+  border-color: var(--accent2);
+  color: var(--accent2);
+}
+
+.resetBtn {
+  align-self: flex-start;
+  padding: 0.4rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.78rem;
+  transition: all var(--transition);
+}
+.resetBtn:hover { border-color: var(--red); color: var(--red); }

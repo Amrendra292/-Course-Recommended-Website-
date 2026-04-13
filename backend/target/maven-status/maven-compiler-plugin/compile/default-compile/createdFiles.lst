@@ -1,0 +1,11 @@
+com\courserecommender\CourseRecommenderApplication.class
+com\courserecommender\config\CorsConfig.class
+com\courserecommender\controller\CourseController.class
+com\courserecommender\repository\CourseRepository.class
+com\courserecommender\model\Course$Builder.class
+com\courserecommender\service\CourseService.class
+com\courserecommender\dto\ApiResponse.class
+com\courserecommender\dto\CourseDTO.class
+com\courserecommender\model\Course.class
+com\courserecommender\dto\CourseDTO$Builder.class
+com\courserecommender\config\DataSeeder.class
